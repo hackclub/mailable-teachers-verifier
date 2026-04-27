@@ -1,0 +1,16 @@
+node_modules
+dist
+.git
+.env
+.env.local
+*.log
+.DS_Store
+playwright-report
+test-results
+screenshots
+.claude
+AGENTS.local.md
+README.md
+test
+Dockerfile
+.dockerignore
