@@ -1,0 +1,33 @@
+{
+  "name": "teacher-verifier",
+  "version": "0.1.0",
+  "description": "Multi-source cross-validation of teacher rosters — proves a scraped teacher actually currently teaches at the school.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "migrate": "tsx scripts/migrate.ts",
+    "verify:sample": "tsx src/index.ts --sample 50",
+    "verify:all": "tsx src/index.ts --all",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "@browserbasehq/stagehand": "^2.0.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.1",
+    "playwright": "^1.50.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
